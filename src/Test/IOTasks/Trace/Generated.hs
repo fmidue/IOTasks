@@ -17,7 +17,7 @@ module Test.IOTasks.Trace.Generated
   , progReadAbstract
   , withValueConstraints
   , value
-  , generateTrace
+  , randomTrace
   , solveTrace
   ) where
 
@@ -90,8 +90,8 @@ instance GeneralizedTrace AbstractTrace' (OptFlag, Set (OutputPattern 'Specifica
 
 -- | random search for variable assignments
 --   (generation will loop forever on unsatisfiable constraints)
-generateTrace :: Size -> AbstractTrace -> Gen NTraceGeneralized
-generateTrace sz t = genTrace `orErrorFrom` checkInputVariables "generateTrace" t
+randomTrace :: Size -> AbstractTrace -> Gen NTraceGeneralized
+randomTrace sz t = genTrace `orErrorFrom` checkInputVariables "randomTrace" t
   where
     constraints = traceValueConstraints t
     genTrace = do

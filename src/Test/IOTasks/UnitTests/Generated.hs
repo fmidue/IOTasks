@@ -56,7 +56,7 @@ checkRandomWith args p = void . checkRandomWithOutcome args p
 
 checkRandomWithOutcome :: Args -> IOrep () -> [AbstractTrace] -> IO CoreOutcome
 checkRandomWithOutcome Args{..} p ts = do
-  suite <- generate (concat <$> mapM (vectorOf testsPerTrace . generateTrace (Size inputRange sequenceLength)) ts)
+  suite <- generate (concat <$> mapM (vectorOf testsPerTrace . randomTrace (Size inputRange sequenceLength)) ts)
   checkGeneralizedWithOutcome (Simple.Args terminalOutput feedbackStyle) p suite
 
 checkConstrained :: IOrep () -> [AbstractTrace] -> IO ()

@@ -1,10 +1,10 @@
 name:                IOTasks
-version:             2.4.0
+version:             2.4.1
 github:              "fmidue/IOTasks"
 license:             BSD3
 author:              "Oliver Westphal"
 maintainer:          "oliver.westphal@uni-due.de"
-copyright:           "2023 Oliver Westphal"
+copyright:           "2026 Oliver Westphal"
 
 extra-source-files:
 - README.md
