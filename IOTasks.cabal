@@ -5,14 +5,14 @@ cabal-version: 1.12
 -- see: https://github.com/sol/hpack
 
 name:           IOTasks
-version:        2.4.0
+version:        2.4.1
 description:    Please see the README on GitHub at <https://github.com/fmidue/IOTasks#readme>
 category:       Testing
 homepage:       https://github.com/fmidue/IOTasks#readme
 bug-reports:    https://github.com/fmidue/IOTasks/issues
 author:         Oliver Westphal
 maintainer:     oliver.westphal@uni-due.de
-copyright:      2023 Oliver Westphal
+copyright:      2026 Oliver Westphal
 license:        BSD3
 license-file:   LICENSE
 build-type:     Simple
